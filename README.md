@@ -49,5 +49,12 @@ Two tab-separated value (.tsv) files are in OUTPUT_DIR/Phased:
 + "*_variants.tsv": predicted haplotype name, chromosome, position, base.  
 + "*_clustered_read_name.tsv": predicted haplotype name, read name.  
 
+# Citation
+Yun Gao, Junhai Qi, Ting Yu, Guojun Li. nTChap: an accurate method for polyploid haplotype reconstruction. BMC Genomics, 2026. doi: 10.1186/s12864-025-12440-w.
+        
+        
+        
+        
+
 # Any questions
-With any questions. Please, contact: gaoyun3304@163.com
+With any questions. Please contact: gaoyun3304@163.com
